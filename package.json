@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "scripts": {
+    "fetch-day-1": "node --env-file=.env day-1/part1.js"
+  }
+}

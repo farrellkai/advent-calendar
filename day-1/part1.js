@@ -1,0 +1,19 @@
+import { fetchInput } from '../fetchInput.js';
+import { mapData } from './mapData.js';
+
+const data = await fetchInput('https://adventofcode.com/2026/day/1/input');
+
+const map = mapData(data);
+
+const part1 = (map) => {
+  const sortedMap = new Map([...map.entries()].sort((a, b) => b[1] - a[1]));
+  const keys = Array.from(sortedMap.keys()).slice(0, 3);
+
+  let output = 1;
+  for (let el of keys) {
+    output *= +el;
+  }
+  return output;
+};
+
+console.log(part1(map));
