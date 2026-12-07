@@ -4,7 +4,7 @@ const data = (
   await fetchInput('https://adventofcode.com/2026/day/2/input')
 ).trim();
 
-const robotJourney1 = (program) => {
+const robotJourney = (program) => {
   const sequence = 'roygbv';
   let count = 0;
 
@@ -29,7 +29,9 @@ const robotJourney1 = (program) => {
   return count;
 };
 
-console.log(robotJourney1('roygbv'));
-console.log(robotJourney1('vbgyor'));
-console.log(robotJourney1('vvvvvv'));
-console.log(robotJourney1(data));
+console.log(robotJourney('roygbv'));
+console.log(robotJourney('vbgyor'));
+console.log(robotJourney('vvvvvv'));
+console.log(robotJourney(data));
+
+export { robotJourney };
