@@ -20,6 +20,9 @@ const mapData = (str) => {
 const map = mapData(data);
 
 const createLongerJourney = (map) => {
+  let output = '';
   const sequence = 'roygbv';
+
+  let i = 0;
   while (map.size > 0) {}
 };
