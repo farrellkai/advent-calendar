@@ -32,5 +32,6 @@ const createLongerJourney = (map) => {
       }
       map.delete(sequence[i]);
     }
+    i = 0 ? sequence.length - 1 : i - 1;
   }
 };
