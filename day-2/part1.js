@@ -1,6 +1,8 @@
 import { fetchInput } from '../fetchInput.js';
 
-const data = await fetchInput('https://adventofcode.com/2026/day/2/input');
+const data = (
+  await fetchInput('https://adventofcode.com/2026/day/2/input')
+).trim();
 
 const robotJourney1 = (program) => {
   const sequence = 'roygbv';
@@ -27,4 +29,7 @@ const robotJourney1 = (program) => {
   return count;
 };
 
+console.log(robotJourney1('roygbv'));
+console.log(robotJourney1('vbgyor'));
 console.log(robotJourney1('vvvvvv'));
+console.log(robotJourney1(data));
