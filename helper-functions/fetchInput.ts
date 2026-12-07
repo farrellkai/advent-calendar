@@ -1,4 +1,4 @@
-export async function fetchInput(url) {
+export async function fetchInput(url: string): Promise<string> {
   let session = process.env.AOC_SESSION;
 
   if (!session) {

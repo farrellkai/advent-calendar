@@ -5,14 +5,14 @@ const data = (
   await fetchInput('https://adventofcode.com/2026/day/2/input')
 ).trim();
 
-const mapData = (str) => {
-  const map = new Map();
+const mapData = (str: string): Map<string, number> => {
+  const map = new Map<string, number>();
 
   let i = 0;
   while (i < str.length) {
     !map.has(str[i])
       ? map.set(str[i], 1)
-      : map.set(str[i], map.get(str[i]) + 1);
+      : map.set(str[i], (map.get(str[i]) ?? 0) + 1);
     i++;
   }
   return map;
@@ -20,16 +20,16 @@ const mapData = (str) => {
 
 const map = mapData(data);
 
-const createLongerJourney = (map) => {
+const createLongerJourney = (map: Map<string, number>): string => {
   let output = '';
   const sequence = 'roygbv';
 
   let i = 0;
   while (map.size > 0) {
     if (map.has(sequence[i])) {
-      while (map.get(sequence[i]) > 0) {
+      while ((map.get(sequence[i]) ?? 0) > 0) {
         output += sequence[i];
-        map.set(sequence[i], map.get(sequence[i]) - 1);
+        map.set(sequence[i], (map.get(sequence[i]) ?? 0) - 1);
       }
       map.delete(sequence[i]);
     }

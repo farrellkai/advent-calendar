@@ -1,6 +1,13 @@
 {
   "type": "module",
   "scripts": {
-    "fetch-day-1": "node --env-file=.env day-1/part1.js"
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "fetch-day-1": "npm run build && node --env-file=.env dist/day-1/part1.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
   }
 }

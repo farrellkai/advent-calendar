@@ -4,7 +4,7 @@ const data = (
   await fetchInput('https://adventofcode.com/2026/day/2/input')
 ).trim();
 
-const robotJourney = (program) => {
+const robotJourney = (program: string): number => {
   const sequence = 'roygbv';
   let count = 0;
 

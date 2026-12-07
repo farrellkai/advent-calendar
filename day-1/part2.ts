@@ -5,7 +5,7 @@ const data = await fetchInput('https://adventofcode.com/2026/day/1/input');
 
 const map = mapData(data);
 
-const part2 = (map) => {
+const part2 = (map: Map<string, number>) => {
   const sortedMap = new Map([...map.entries()].sort((a, b) => a[1] - b[1]));
   const keys = Array.from(sortedMap.keys()).slice(0, 3);
 
