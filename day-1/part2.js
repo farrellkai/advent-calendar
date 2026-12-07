@@ -1,5 +1,5 @@
-import { fetchInput } from '../fetchInput.js';
-import { mapData } from './mapData.js';
+import { fetchInput } from '../helper-functions/fetchInput.js';
+import { mapData } from '../helper-functions/mapData.js';
 
 const data = await fetchInput('https://adventofcode.com/2026/day/1/input');
 
