@@ -24,5 +24,8 @@ const createLongerJourney = (map) => {
   const sequence = 'roygbv';
 
   let i = 0;
-  while (map.size > 0) {}
+  while (map.size > 0) {
+    if (map.has(sequence[i])) {
+    }
+  }
 };
