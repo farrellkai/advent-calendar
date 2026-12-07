@@ -21,4 +21,5 @@ const map = mapData(data);
 
 const createLongerJourney = (map) => {
   const sequence = 'roygbv';
+  while (map.size > 0) {}
 };
