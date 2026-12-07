@@ -36,3 +36,5 @@ const createLongerJourney = (map) => {
   }
   return output;
 };
+
+const alteredProgram = createLongerJourney(map);
