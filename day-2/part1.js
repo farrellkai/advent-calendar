@@ -6,6 +6,7 @@ const robotJourney1 = (program) => {
   const sequence = 'roygbv';
   let count = 0;
 
+  let start = true;
   let robotI = 0;
   let programI = 0;
   while (programI < program.length) {
