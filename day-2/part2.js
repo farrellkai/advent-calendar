@@ -14,6 +14,7 @@ const mapData = (str) => {
       : map.set(str[i], map.get(str[i]) + 1);
     i++;
   }
+  return map;
 };
 
 const robotJourney2 = (map) => {};
