@@ -17,4 +17,6 @@ const mapData = (str) => {
   return map;
 };
 
+const map = mapData(data);
+
 const robotJourney2 = (map) => {};
