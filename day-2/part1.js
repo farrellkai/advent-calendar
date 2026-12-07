@@ -19,7 +19,10 @@ const robotJourney1 = (program) => {
     if (sequence[robotI] !== program[programI]) {
       robotI++;
       count++;
-    } else programI++;
+    } else {
+      programI++;
+      start = true;
+    }
   }
   return count;
 };
