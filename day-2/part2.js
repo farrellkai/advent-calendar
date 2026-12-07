@@ -19,4 +19,6 @@ const mapData = (str) => {
 
 const map = mapData(data);
 
-const createLongerJourney = (map) => {};
+const createLongerJourney = (map) => {
+  const sequence = 'roygbv';
+};
