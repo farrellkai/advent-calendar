@@ -9,6 +9,9 @@ const mapData = (str) => {
 
   let i = 0;
   while (i < str.length) {
+    !map.has(str[i])
+      ? map.set(str[i], 1)
+      : map.set(str[i], map.get(str[i]) + 1);
     i++;
   }
 };
