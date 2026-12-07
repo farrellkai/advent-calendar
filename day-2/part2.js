@@ -28,6 +28,7 @@ const createLongerJourney = (map) => {
     if (map.has(sequence[i])) {
       while (map.get(sequence[i]) > 0) {
         output += sequence[i];
+        map.set(sequence[i], map.get(sequence[i]) - 1);
       }
     }
   }
