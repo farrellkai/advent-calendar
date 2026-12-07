@@ -6,3 +6,5 @@ const data = (
 ).trim();
 
 const map = mapData(data);
+
+const robotJourney2 = (map) => {};
