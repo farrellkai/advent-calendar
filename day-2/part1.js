@@ -15,4 +15,5 @@ const robotJourney1 = (program) => {
       count++;
     } else programI++;
   }
+  return count;
 };
