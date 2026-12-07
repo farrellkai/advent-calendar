@@ -6,6 +6,11 @@ const data = (
 
 const mapData = (str) => {
   const map = new Map();
+
+  let i = 0;
+  while (i < str.length) {
+    i++;
+  }
 };
 
 const robotJourney2 = (map) => {};
