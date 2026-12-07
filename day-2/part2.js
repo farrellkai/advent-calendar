@@ -30,6 +30,7 @@ const createLongerJourney = (map) => {
         output += sequence[i];
         map.set(sequence[i], map.get(sequence[i]) - 1);
       }
+      map.delete(sequence[i]);
     }
   }
 };
