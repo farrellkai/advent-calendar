@@ -19,4 +19,4 @@ const mapData = (str) => {
 
 const map = mapData(data);
 
-const robotJourney2 = (map) => {};
+const createLongerJourney = (map) => {};
