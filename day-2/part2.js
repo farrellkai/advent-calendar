@@ -1,4 +1,5 @@
 import { fetchInput } from '../helper-functions/fetchInput.js';
+import { robotJourney } from './part1.js';
 
 const data = (
   await fetchInput('https://adventofcode.com/2026/day/2/input')
@@ -38,3 +39,5 @@ const createLongerJourney = (map) => {
 };
 
 const alteredProgram = createLongerJourney(map);
+
+console.log(robotJourney(alteredProgram));
