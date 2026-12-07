@@ -13,6 +13,6 @@ const robotJourney1 = (program) => {
       robotI++;
       if (robotI === sequence.length) robotI = 0;
       count++;
-    }
+    } else programI++;
   }
 };
