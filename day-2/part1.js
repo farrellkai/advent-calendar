@@ -8,5 +8,8 @@ const robotJourney1 = (program) => {
 
   let robotI = 0;
   let programI = 0;
-  while (programI < program.length) {}
+  while (programI < program.length) {
+    if (sequence[robotI] !== program[programI]) {
+    }
+  }
 };
