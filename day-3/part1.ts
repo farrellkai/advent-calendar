@@ -25,6 +25,7 @@ const findSquares = (data: string[]) => {
             )
               squares++;
           }
+          count++;
         }
       }
     }
