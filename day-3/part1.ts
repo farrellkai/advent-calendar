@@ -7,7 +7,6 @@ const data = (
 if (data.at(-1) === '') data.pop();
 
 const findSquares = (data: string[]) => {
-  const set = new Set<string>();
   let squares = 0;
 
   let row = 0;
@@ -21,13 +20,17 @@ const findSquares = (data: string[]) => {
           if (data[row][i] === '#') {
             if (
               data[row + count][collumn] === '#' &&
-              data[row + count][collumn + count] === '#'
+              data[row + count][i] === '#'
             )
               squares++;
           }
+          i++;
           count++;
         }
       }
+      collumn++;
     }
+    row++;
   }
+  return squares;
 };
