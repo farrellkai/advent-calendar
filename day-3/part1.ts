@@ -5,3 +5,5 @@ const data = (
 ).split(/\r?\n/);
 
 if (data.at(-1) === '') data.pop();
+
+const findSquares = (data: string[]) => {};
