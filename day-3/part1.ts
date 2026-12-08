@@ -8,6 +8,7 @@ if (data.at(-1) === '') data.pop();
 
 const findSquares = (data: string[]) => {
   const set = new Set<string>();
+  let squares = 0;
 
   let row = 0;
   while (row < data.length) {}
