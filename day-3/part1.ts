@@ -15,6 +15,7 @@ const findSquares = (data: string[]) => {
     let collumn = 0;
     while (collumn < data[row].length) {
       if (data[row][collumn] === '#') {
+        let count = 0;
         let i = collumn;
         while (i < data[row].length) {}
       }
