@@ -1,3 +1,7 @@
 import { fetchInput } from '../helper-functions/fetchInput.js';
 
-const data = await fetchInput('https://adventofcode.com/2026/day/3/input');
+const data = (
+  await fetchInput('https://adventofcode.com/2026/day/3/input')
+).split(/\r?\n/);
+
+if (data.at(-1) === '') data.pop();
