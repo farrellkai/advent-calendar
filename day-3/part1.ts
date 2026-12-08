@@ -19,6 +19,7 @@ const findSquares = (data: string[]) => {
         while (i < data[row].length) {
           if (data[row][i] === '#') {
             if (
+              row + count < data.length &&
               data[row + count][collumn] === '#' &&
               data[row + count][i] === '#'
             )
@@ -34,3 +35,5 @@ const findSquares = (data: string[]) => {
   }
   return squares;
 };
+
+console.log(findSquares(data));
