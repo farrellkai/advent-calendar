@@ -6,4 +6,6 @@ const data = (
 
 if (data.at(-1) === '') data.pop();
 
-const findSquares = (data: string[]) => {};
+const findSquares = (data: string[]) => {
+  const set = new Set<string>();
+};
